@@ -539,6 +539,7 @@
   }
 
   function renderFeed(items) {
+    if (Array.isArray(items)) state.chat.items = items;
     var feed = $("#chat-feed");
     var nearBottom = feed.scrollHeight - feed.scrollTop - feed.clientHeight < 90;
     var wasEmpty = feed.childElementCount === 0;
