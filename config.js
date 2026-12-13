@@ -4,6 +4,6 @@
  * 실제 배포 시 GitHub Pages 에서 이 파일만 수정해도 됩니다.
  */
 window.AI_OFFICE_CONFIG = {
-  GOOGLE_CLIENT_ID: "YOUR_GOOGLE_CLIENT_ID.apps.googleusercontent.com",
+  GOOGLE_CLIENT_ID: "832640121837-2btvnhendsskkihngno97cnppko6lq66.apps.googleusercontent.com",
   RELAY_URL: "https://YOUR-RELAY-SERVICE.onrender.com"
 };
