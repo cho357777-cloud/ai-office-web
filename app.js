@@ -207,9 +207,12 @@
   function showLogin(message) {
     $("#app-screen").hidden = true;
     $("#login-screen").hidden = false;
-    var msg = $("#login-msg");
-    msg.textContent = message || "";
-    msg.className = message ? "login-msg" : "login-msg info";
+    // 넘겨받은 메시지가 있을 때만 교체한다(설정 안내를 지우지 않도록).
+    if (message !== undefined && message !== null) {
+      var msg = $("#login-msg");
+      msg.textContent = message;
+      msg.className = message ? "login-msg" : "login-msg info";
+    }
   }
 
   function showApp() {
@@ -308,7 +311,7 @@
   function initLoginScreen() {
     if (!configReady()) {
       var msg = $("#login-msg");
-      msg.className = "login-msg";
+      msg.className = "login-msg info";
       msg.textContent = "config.js 에 GOOGLE_CLIENT_ID 와 RELAY_URL 을 먼저 채워 주세요.";
       $("#google-button").hidden = true;
       return;
@@ -694,7 +697,7 @@
     initLoginScreen();
 
     if (currentSession()) showApp();
-    else showLogin("");
+    else showLogin();
   }
 
   // 테스트·디버그용(비밀값 없음): 렌더 함수만 노출
