@@ -118,7 +118,7 @@
   }
 
   function targetLabel(source) {
-    return source === "pickle" ? "피클AI" : source === "agent-room" ? "메타 뮤즈" : "대시보드";
+    return source === "pickle" ? "피클AI" : source === "agent-room" ? "메타 뮤즈" : "채팅방";
   }
 
   function authorOf(item) {

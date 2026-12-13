@@ -409,6 +409,11 @@ textarea {
   -webkit-overflow-scrolling: touch;
 }
 
+/* 피드 항목이 세로로 찌그러지지 않게 한다(배지·말풍선이 잘리는 원인) */
+.feed > * {
+  flex: 0 0 auto;
+}
+
 .msg {
   display: flex;
   flex-direction: column;
